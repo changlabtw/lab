@@ -19,11 +19,16 @@ Repressed TADs are 3D structural units of chromosome organization in *Drosophila
 
 ### Publications
 
+- [How Read Mapping Shapes Hi-C Loop and TAD Detection: A Comparative Evaluation of BWA and Bowtie2 Strategies](https://doi.org/10.1093/bioadv/vbag347)  
+  *2026 · Bioinformatics Advances*
+  <details class="work-summary"><summary>Summary</summary>Every Hi-C pipeline begins with read mapping, yet benchmarking studies usually start further downstream, from contact matrices or loop callers. This evaluation fills that gap, comparing six mapping procedures across three human Hi-C datasets spanning two cell types and two restriction enzymes. BWA-based strategies generally yielded more usable contacts than Bowtie2-based ones, and mapping both read ends together outperformed mapping them separately; `bwa mem -5SP` is recommended as a practical default. (Summary adapted from the [ISCB introduction](https://www.facebook.com/share/p/197XGsPirE/).)</details>
 - [scHiCGNN: Per-Chromosome Graph Attention for Single-Cell Hi-C Clustering](https://doi.org/10.1093/bioadv/vbag338)  
   *2026 · Bioinformatics Advances*  
   [Code](https://github.com/changlabtw/schicgnn){.pub-link .pub-link-code}
+  <details class="work-summary"><summary>Summary</summary>Single-cell Hi-C yields contact matrices that are up to 99% zeros, which flattened PCA pipelines handle poorly; scHiCGNN instead treats each chromosome's contact matrix as a weighted graph, applies multi-head graph attention and fuses the per-chromosome embeddings into one compact cell representation for clustering. Across six public datasets spanning 171 to 19,388 cells, it beat PCA baselines every time and reached an Adjusted Rand Index of 0.944 on the Ramani dataset. (Summary adapted from the [ISCB introduction](https://www.facebook.com/share/p/1DzD48RFGd/).)</details>
 - [Topological screen identifies hundreds of Cp190- and CTCF-dependent Drosophila chromatin insulator elements](https://doi.org/10.1126/sciadv.ade0090)  
   *2023 · Science Advances*
+  <details class="work-summary"><summary>Summary</summary>A topological screen in *Drosophila* cells lacking CTCF and Cp190 identifies hundreds of insulator elements that modulate local chromatin interactions without driving global genome folding, suggesting Cp190 functions by promoting insulator protein cobinding rather than loop formation.</details>
 - [Pattern recognition of topologically associating domains using deep learning](https://doi.org/10.1186/s12859-022-05075-1)  
   *2022 · BMC Bioinformatics*
 - [HiCmapTools: a tool to access HiC contact maps](https://doi.org/10.1186/s12859-022-04589-y)  
@@ -57,6 +62,7 @@ library. — Cedric Notredame
 - [Incorporating alignment uncertainty into Felsenstein’s phylogenetic bootstrap to improve its reliability](https://doi.org/10.1093/bioinformatics/btz082)  
   *2021 · Bioinformatics*  
   [Code](https://github.com/changlabtw/wpSBOOT){.pub-link .pub-link-code} [Docs](https://changlabtw.github.io/wpSBOOT/){.pub-link .pub-link-docs}
+  <details class="work-summary"><summary>Summary</summary>Sampling alignment columns across alternative aligners enhances the discriminative power of bootstrap support regarding tree topology correctness.</details>
 - [PSI/TM-Coffee: a web server for fast and accurate multiple sequence alignments of regular and transmembrane proteins using homology extension on reduced databases](https://doi.org/10.1093/nar/gkw300)  
   *2016 · Nucleic Acids Research*  
   [Web server](http://tcoffee.crg.cat/apps/tcoffee/do:tmcoffee){.pub-link .pub-link-web}
@@ -69,8 +75,10 @@ library. — Cedric Notredame
   *2014*
 - [TCS: A new multiple sequence alignment reliability measure to estimate alignment accuracy and improve phylogenetic tree reconstruction](https://doi.org/10.1093/molbev/msu117)  
   *2014 · Molecular Biology and Evolution*
+  <details class="work-summary"><summary>Summary</summary>The reliability of a multiple sequence alignment can be robustly quantified using the Transitive Consistency Score, derived from the T-Coffee pairwise library.</details>
 - [Accurate multiple sequence alignment of transmembrane proteins with PSI-Coffee](https://doi.org/10.1186/1471-2105-13-S4-S1)  
   *2012 · BMC Bioinformatics*
+  <details class="work-summary"><summary>Summary</summary>Homology extension combined with a consistency-based approach significantly improves the multiple sequence alignment of alpha-helical transmembrane proteins.</details>
 - [Using the T-Coffee package to build multiple sequence alignments of protein, RNA, DNA sequences and 3D structures](https://doi.org/10.1038/nprot.2011.393)  
   *2011 · Nature Protocols*
 - [T-Coffee: a web server for the multiple sequence alignment of protein and RNA sequences using structural information and homology extension](https://doi.org/10.1093/nar/gkr245)  
@@ -94,6 +102,7 @@ attributes that characterize cell subpopulations
 - [scHiCGNN: Per-Chromosome Graph Attention for Single-Cell Hi-C Clustering](https://doi.org/10.1093/bioadv/vbag338)  
   *2026 · Bioinformatics Advances*  
   [Code](https://github.com/changlabtw/schicgnn){.pub-link .pub-link-code}
+  <details class="work-summary"><summary>Summary</summary>Single-cell Hi-C yields contact matrices that are up to 99% zeros, which flattened PCA pipelines handle poorly; scHiCGNN instead treats each chromosome's contact matrix as a weighted graph, applies multi-head graph attention and fuses the per-chromosome embeddings into one compact cell representation for clustering. Across six public datasets spanning 171 to 19,388 cells, it beat PCA baselines every time and reached an Adjusted Rand Index of 0.944 on the Ramani dataset. (Summary adapted from the [ISCB introduction](https://www.facebook.com/share/p/1DzD48RFGd/).)</details>
 - [scGHSOM: A Hierarchical Framework for Single-Cell Data Clustering and Visualization](https://doi.org/10.1109/TCBBIO.2025.3593632)  
   *2026 · IEEE Transactions on Computational Biology and Bioinformatics*  
   [Code](https://github.com/changlabtw/scGHSOM){.pub-link .pub-link-code}
@@ -127,6 +136,7 @@ performance but also uncover latent relationships within the data
 - [MS2CNN: predicting MS/MS spectrum based on protein sequence using deep convolutional neural networks](https://doi.org/10.1186/s12864-019-6297-6)  
   *2019 · BMC Genomics*  
   [Code](https://github.com/changlabtw/MS2CNN){.pub-link .pub-link-code}
+  <details class="work-summary"><summary>Summary</summary>Predicted MS2 spectra improve the sensitivity and coverage of peptide identification. MS2CNN was among the first deep-learning approaches to this problem, outperforming MS2PIP, matching pDeep overall, and performing best on the hardest 3+ charge peptides.</details>
 - [The CAFA challenge reports improved protein function prediction and new functional annotations for hundreds of genes through experimental screens](https://doi.org/10.1186/s13059-019-1835-8)  
   *2019 · Genome Biology*
 - [PSLCNN: Protein Subcellular Localization Prediction for Eukaryotes and Prokaryotes Using Deep Learning](https://doi.org/10.1109/taai48200.2019.8959851)  

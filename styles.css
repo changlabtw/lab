@@ -262,3 +262,23 @@ footer, .nav-footer { border-top: 1px solid var(--rule); color: var(--muted); }
 .res-kind-data { background: var(--olive); }
 .res-kind-web, .res-kind-docs { background: #5b6b7a; }
 .res-meta { font-size: .82rem; color: var(--muted); }
+
+/* ------------------------------------ research 頁著作的可展開摘要 */
+/* 收合時只是一行小字,不讓完整清單變長;展開後沿用 .pub-why 的左線樣式,
+   讓讀者認得這和 Publications 頁卡片上的說明是同一種東西。 */
+.work-summary { margin: .15rem 0 .35rem; font-size: .9rem; }
+.work-summary > summary {
+  cursor: pointer;
+  width: fit-content;
+  font-size: .78rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+  color: #0b6e66;
+}
+.work-summary > summary:hover { text-decoration: underline; }
+.work-summary[open] {
+  padding-left: .9rem;
+  border-left: 2px solid var(--rule);
+  color: #33414e;
+}
+.work-summary[open] > summary { margin-left: -.9rem; padding-left: .9rem; margin-bottom: .25rem; }

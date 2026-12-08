@@ -6,9 +6,9 @@ description: News from Jia-Ming Chang's Bioinformatic Data Science Lab at Nation
 
 ::: {.news-list}
 ::: {.news-item}
-[2026-11]{.news-date}[paper]{.news-cat .news-cat-paper}
+[2026-12]{.news-date}[paper]{.news-cat .news-cat-paper}
 
-[Paper published in Bioinformatics Advances: scHiCGNN: Per-Chromosome Graph Attention for Single-Cell Hi-C Clustering](https://doi.org/10.1093/bioadv/vbag338)
+Two papers published in Bioinformatics Advances (InCoB 2026): [scHiCGNN: Per-Chromosome Graph Attention for Single-Cell Hi-C Clustering](https://doi.org/10.1093/bioadv/vbag338) and [How Read Mapping Shapes Hi-C Loop and TAD Detection: A Comparative Evaluation of BWA and Bowtie2 Strategies](https://doi.org/10.1093/bioadv/vbag347)
 :::
 ::: {.news-item}
 [2026]{.news-date}[service]{.news-cat .news-cat-service}
