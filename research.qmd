@@ -127,7 +127,8 @@ performance but also uncover latent relationships within the data
 ### Data & Code
 
 - [**PSLDoc**](https://github.com/jmchanglab/PSLDoc) [Code]{.res-kind .res-kind-code}  
-  Subcellular localization from gapped dipeptides and probabilistic latent semantic analysis.
+  Subcellular localization from gapped dipeptides and probabilistic latent semantic analysis.  
+  [MIT]{.res-meta}
 
 ### Publications
 
