@@ -22,11 +22,12 @@ learning in protein function prediction, apply data science on cancer genomics.
 ## Jia-Ming Chang 張家銘
 Source: https://changlabtw.github.io/lab/pi.html
 
-<img src="media/pi.jpg" alt="Jia-Ming Chang" class="portrait"
-
 Associate professor since 2022/02
 Department of Computer Science, National Chengchi University
 Taipei, Taiwan
+
+Email: (enable JavaScript to view)
+
 
 於清華大學資工系修讀學士與碩士學位，2002年清大畢業後，在中研院資訊所服國防役，2008
 到西班牙巴塞隆納基因調控研究中心 (Centre for Genomic Regulation) 修讀博士學位，2013年到

@@ -39,9 +39,20 @@ include-in-header:
 
 <img src="media/pi.jpg" alt="Jia-Ming Chang" class="portrait">
 
-Associate professor since 2022/02
-Department of Computer Science, National Chengchi University
+Associate professor since 2022/02<br>
+Department of Computer Science, National Chengchi University<br>
 Taipei, Taiwan
+
+<p class="pi-email">Email: <a class="obf-email" data-u="gnahcmj" data-d="wt.ude.uccn" href="contact.html">(enable JavaScript to view)</a></p>
+<script>
+// 信箱反轉存放、由瀏覽器組回,HTML 原始碼裡沒有完整地址,擋掉多數爬蟲
+document.querySelectorAll('a.obf-email').forEach(function (a) {
+  var r = function (s) { return s.split('').reverse().join(''); };
+  var e = r(a.dataset.u) + '@' + r(a.dataset.d);
+  a.href = 'mailto:' + e;
+  a.textContent = e;
+});
+</script>
 
 於清華大學資工系修讀學士與碩士學位，2002年清大畢業後，在中研院資訊所服國防役，2008
 到西班牙巴塞隆納基因調控研究中心 (Centre for Genomic Regulation) 修讀博士學位，2013年到
@@ -65,11 +76,11 @@ postdoctoral research at the Institute of Human Genetics in Montpellier, France.
 
 ## Educations
 
-- **10/2008-07/2013** PhD. Centre for Genomic Regulation and Universitat Pompeu Fabra, Spain
-  Influence of alignment uncertainty on homology and phylogenetic modeling
+- **10/2008-07/2013** PhD. Centre for Genomic Regulation and Universitat Pompeu Fabra, Spain<br>
+  Influence of alignment uncertainty on homology and phylogenetic modeling<br>
   Supervisor: Dr. Cedric Notredame
-- **09/2000-06/2002** M.S. Dep. of Computer Science, National Tsing Hua University, Taiwan
-  Compact Set Relation and Its Application in the Evaluation of the Evolutionary Tree and Multiple Sequence Alignment
+- **09/2000-06/2002** M.S. Dep. of Computer Science, National Tsing Hua University, Taiwan<br>
+  Compact Set Relation and Its Application in the Evaluation of the Evolutionary Tree and Multiple Sequence Alignment<br>
   Supervisor: Dr. Chuan Yi Tang
 - **09/1996-06/2000** B.S. Dep. of Computer Science, National Tsing Hua University, Taiwan
 
