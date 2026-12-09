@@ -42,7 +42,7 @@ Verified profiles for the same person:
 - wpSBOOT — weighted partial Super Bootstrap ([docs](https://changlabtw.github.io/wpSBOOT/)) (https://github.com/changlabtw/wpSBOOT)
 - PSLCNN — Protein Subcellular Localization using Convolutional Neural Network (https://github.com/changlabtw/PSLCNN)
 - HiCmapTools — a commend line tool to access HiC maps. The complete program provides multi-query modes and analysis tools. (https://github.com/changlabtw/hicmaptools)
-- PSLDoc — Protein Subcellular Localization Prediction based on based on gapped-dipeptides and probabilistic latent semantic analysis (https://github.com/jmchanglab/PSLDoc)
+- PSLDoc — Protein Subcellular Localization Prediction based on based on gapped-dipeptides and probabilistic latent semantic analysis (https://github.com/jmchangTW/PSLDoc)
 - FCS — Finding Compact Set (https://github.com/warnname/FCS)
 
 ## Contact
