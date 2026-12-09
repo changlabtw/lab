@@ -20,7 +20,8 @@ Repressed TADs are 3D structural units of chromosome organization in *Drosophila
 ### Publications
 
 - [How Read Mapping Shapes Hi-C Loop and TAD Detection: A Comparative Evaluation of BWA and Bowtie2 Strategies](https://doi.org/10.1093/bioadv/vbag347)  
-  *2026 · Bioinformatics Advances*
+  *2026 · Bioinformatics Advances*  
+  [Code](https://github.com/changlabtw/HiCNextflow){.pub-link .pub-link-code}
   <details class="work-summary"><summary>Summary</summary>Every Hi-C pipeline begins with read mapping, yet benchmarking studies usually start further downstream, from contact matrices or loop callers. This evaluation fills that gap, comparing six mapping procedures across three human Hi-C datasets spanning two cell types and two restriction enzymes. BWA-based strategies generally yielded more usable contacts than Bowtie2-based ones, and mapping both read ends together outperformed mapping them separately; `bwa mem -5SP` is recommended as a practical default. (Summary adapted from the [ISCB introduction](https://www.facebook.com/share/p/197XGsPirE/).)</details>
 - [scHiCGNN: Per-Chromosome Graph Attention for Single-Cell Hi-C Clustering](https://doi.org/10.1093/bioadv/vbag338)  
   *2026 · Bioinformatics Advances*  
